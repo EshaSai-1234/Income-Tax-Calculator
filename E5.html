@@ -1,0 +1,112 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Income & Tax Calculator</title>
+   <link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+</head>
+<body>
+
+<div class="main-box">
+
+    <div class="header">
+        TAXMANN'S
+    </div>
+
+    <div class="sub-header">
+        INCOME & TAX CALCULATOR
+    </div>
+
+    <div class="row">
+        <span>Step 1 : Assessment Year</span>
+        <select>
+ 
+<option>2025-26</option>
+<option>2024-25</option> 
+ <option>2023-24</option>
+ <option>2022-23</option>
+ <option>2022-21</option>
+
+        </select>
+    </div>
+
+    <div class="row">
+        <span>Step 2 : Tax Payer</span>
+        <select>
+            <option>Individual</option>
+          <option>Company</option>
+  
+        </select>
+    </div>
+
+    <div class="row">
+        <span>Step 3 : Male / Female / Senior Citizen</span>
+        <select>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Senior Citizen</option>
+        </select>
+    </div>
+
+    <div class="row">
+        <span>Step 4 : Residential Status</span>
+        <select>
+            <option>Resident</option>
+        <option>Non-Resident (NRI)</option>
+     
+     </select>
+    </div>
+
+    <div class="row">
+        <span>Step 5 : Net Taxable Income</span>
+        <input type="number" id="income">
+    </div>
+
+    <div class="tax-header">
+        YOUR TAX COMPUTATION
+    </div>
+
+    <div class="row light">
+        <span>Income Tax</span>
+        <input type="text" id="tax" readonly>
+    </div>
+
+    <div class="row light">
+        <span>Surcharge</span>
+        <input type="text" value="0" readonly>
+    </div>
+
+    <div class="row light">
+        <span>Health and Education Cess @ 4%</span>
+        <input type="text" id="cess" readonly>
+    </div>
+
+    <div class="row light">
+        <span>Total Tax Liability</span>
+        <input type="text" id="total" readonly>
+    </div>
+
+    <div class="buttons">
+        <button onclick="calculateTax()">Calculate</button>
+        <button onclick="resetForm()" class="reset">Reset</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+
+
+
+
+
+
+</body>
+</html>
